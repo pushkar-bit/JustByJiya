@@ -1,0 +1,37 @@
+/* Premium Shimmer Animation */
+.bg-shimmer {
+    background: linear-gradient(90deg,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(251, 194, 235, 0.2) 50%,
+            rgba(255, 255, 255, 0) 100%);
+    background-size: 200% 100%;
+    animation: shimmer-swipe 2s infinite ease-in-out;
+}
+
+@keyframes shimmer-swipe {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+/* Premium Glass Cards */
+.card-premium {
+    @apply bg-white/40 backdrop-blur-3xl border border-white shadow-2xl shadow-pink-100/20 transition-all duration-500;
+}
+
+.card-premium:hover {
+    @apply -translate-y-2 shadow-pink-200/40 border-white/60;
+}
+
+/* iOS Style Soft Shadow */
+.shadow-ios {
+    box-shadow: 0 10px 25px -5px rgba(251, 194, 235, 0.3), 0 8px 10px -6px rgba(166, 193, 238, 0.2);
+}
+
+.hover-shadow-ios:hover {
+    box-shadow: 0 20px 35px -5px rgba(251, 194, 235, 0.4), 0 12px 15px -8px rgba(166, 193, 238, 0.3);
+}
